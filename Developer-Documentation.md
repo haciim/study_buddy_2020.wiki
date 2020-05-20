@@ -12,7 +12,7 @@ Within our main project folder, there are there are the following files and dire
 ## Building the Software
 Gradle is integrated to automatically build the system. To do so manually, you can click the green hammer on the top tool bar of Android Studio. Otherwise, run the _build_ task under the build directory in the gradle sidebar. 
 ## Testing the Software
-Gradle will automatically test the system otherwise run the individual test cases in the `app/test/java` directory.
+Gradle will automatically test the system, otherwise, run the individual test cases in the `app/test/java` directory.
 ## Adding New Tests
 _Naming Convention_: `class-being-testedTest.java`, individual method names describe more specific test case
 
